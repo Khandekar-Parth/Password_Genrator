@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>PassWord-Genrator | Parth Khandekar</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Password-Genrator</h1>
+
+      <input type="text" class="passBox" id="passBox"disabled />
+
+      <input type="range" min="1" max="16" value="8" id="inputSlider" />
+
+      <div class="row">
+        <p class="passwordLength">PASSWORD LENGTH:</p>
+        <span id="sliderValue"></span>
+      </div>
+      <div class="row">
+        <label for="lowercase"> Include Lowercase letter (a-z) : </label>
+      <input type="checkbox" name="lowercase" id="lowercase">
+      </div>
+      <div class="row">
+        <label for="uppercase"> Include Uppercase letter (A-Z) : </label>
+      <input type="checkbox" name="uppercase" id="uppercase">
+      </div>
+      <div class="row">
+        <label for="number"> Include Number  (0-9) : </label>
+      <input type="checkbox" name="number" id="number">
+      </div>
+      <div class="row">
+        <label for="symbol"> Include Special Character : </label>
+      <input type="checkbox" name="symbol" id="symbol">
+      </div>
+      <button id="genBtn" class="genBtn">Generate Password</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
